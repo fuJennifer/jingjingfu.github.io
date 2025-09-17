@@ -1,0 +1,4 @@
+# Optional: tells GitHub Pages to process with Jekyll and use a simple theme
+theme: jekyll-theme-slate
+title: My Personal Website
+description: Portfolio, projects, and contact

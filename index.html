@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Personal Website</title>
+  <meta name="description" content="Portfolio, projects, and contact.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap">
+    <h1>Hi, I'm <span id="name">Your Name</span> 👋</h1>
+    <p class="subtitle">PhD researcher • ML & Edge Computing • Mom & maker</p>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Efficient Federated Learning on Heterogeneous Edges</h3>
+          <p>GCN + CNN deployments on Raspberry Pi and Android; reduced MAPE by 14–48% vs async FL.</p>
+          <a class="button" href="#" target="_blank" rel="noopener">Paper / Code</a>
+        </article>
+        <article class="card">
+          <h3>Robust FL via Feature Imputation</h3>
+          <p>MLP/LSTM generator that outperforms VAE-based baselines with up to 6.25% ↑ accuracy.</p>
+          <a class="button" href="#" target="_blank" rel="noopener">Paper / Code</a>
+        </article>
+        <article class="card">
+          <h3>Kids' Reading Stamp Device</h3>
+          <p>ESP32-S3 + OLED; playful logging of daily reading for children.</p>
+          <a class="button" href="#" target="_blank" rel="noopener">Build Log</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Short bio here. Replace with a few sentences about your research, interests, and what you're building.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li><strong>Email:</strong> you@example.com</li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/your-username">your-username</a></li>
+        <li><strong>LinkedIn:</strong> <a href="#">Profile</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© <span id="year"></span> Your Name. Built with GitHub Pages.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
